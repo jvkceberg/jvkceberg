@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-> Currently serving in the military, so replies might be slow. Thanks for your patience 🥲
+> Currently serving in the military(27.01 – 28.07), so replies might be slow. Thanks for your patience 🥲
 
 <!--
 **jvkceberg/jvkceberg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
